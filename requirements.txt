@@ -1,0 +1,26 @@
+# 项目依赖
+
+# Web 框架
+fastapi==0.104.1
+uvicorn==0.24.0
+pydantic==2.5.0
+
+# 模板
+jinja2==3.1.2
+
+# PDF 处理
+PyPDF2==3.0.1
+reportlab==4.0.7
+python-docx==0.8.11
+
+# OpenAI SDK（DeepSeek 兼容 OpenAI API 格式）
+openai==1.68.0
+
+# 异步 HTTP
+httpx==0.25.2
+
+# 数据处理
+requests==2.31.0
+
+# 工具
+python-dotenv==1.0.0

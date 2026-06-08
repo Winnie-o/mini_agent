@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>王姚 - 中文简历</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Microsoft YaHei", "SimSun", Arial, sans-serif;
+            line-height: 1.4;
+            color: #333;
+            background-color: #f5f5f5;
+            padding: 10px;
+        }
+
+        .resume-container {
+            width: 210mm;
+            height: 297mm;
+            margin: 0 auto;
+            background-color: white;
+            padding: 15mm;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 3mm;
+            padding-bottom: 4mm;
+            border-bottom: 2px solid #333;
+        }
+
+        .name {
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 8px;
+            color: #333;
+        }
+
+        .contact-info {
+            font-size: 12px;
+            color: #666;
+            margin-bottom: 2px;
+        }
+
+        .section {
+            margin-bottom: 4mm;
+        }
+
+        .section-title {
+            font-size: 14px;
+            font-weight: bold;
+            background-color: #f0f0f0;
+            padding: 4px 8px;
+            margin-bottom: 3mm;
+            border-left: 3px solid #333;
+        }
+
+        .item {
+            margin-bottom: 2mm;
+            padding-left: 4mm;
+        }
+
+        .item-title {
+            font-weight: bold;
+            font-size: 12px;
+            margin-bottom: 1mm;
+        }
+
+        .item-subtitle {
+            font-size: 11px;
+            color: #666;
+            margin-bottom: 1mm;
+        }
+
+        .item-desc {
+            font-size: 11px;
+            line-height: 1.3;
+            color: #555;
+        }
+
+        ul {
+            margin-left: 4mm;
+            font-size: 11px;
+            line-height: 1.3;
+        }
+
+        li {
+            margin-bottom: 1mm;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            font-size: 11px;
+        }
+
+        .skill-tag {
+            background-color: #e8e8e8;
+            padding: 2px 6px;
+            border-radius: 3px;
+            white-space: nowrap;
+        }
+
+        @media print {
+            body {
+                background-color: white;
+                padding: 0;
+            }
+            .resume-container {
+                width: 100%;
+                height: auto;
+                margin: 0;
+                padding: 15mm;
+                box-shadow: none;
+                page-break-after: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="resume-container">
+        <!-- 个人信息 -->
+        <div class="header">
+            <div class="name">王姚</div>
+            <div class="contact-info">📧 wang.yao@example.com | 📱 138-0013-8000 | 🔗 北京</div>
+        </div>
+
+        <!-- 求职目标 -->
+        
+        <div class="section">
+            <div class="section-title">求职目标</div>
+            <div class="item">
+                <div class="item-desc">Python 高级工程师</div>
+            </div>
+        </div>
+        
+
+        <!-- 教育背景 -->
+        
+        <div class="section">
+            <div class="section-title">教育背景</div>
+            
+            <div class="item">
+                <div class="item-title">清华大学</div>
+                <div class="item-subtitle">本科 | 计算机科学 | 2018-2022</div>
+                
+            </div>
+            
+            <div class="item">
+                <div class="item-title">北京大学</div>
+                <div class="item-subtitle">硕士 | 人工智能 | 2022-2024</div>
+                
+            </div>
+            
+        </div>
+        
+
+        <!-- 工作经历 -->
+        
+        <div class="section">
+            <div class="section-title">工作经历</div>
+            
+            <div class="item">
+                <div class="item-title">Python 工程师 | ByteDance</div>
+                <div class="item-subtitle">2022-2023</div>
+                
+                <ul>
+                
+                    <li>开发高性能数据处理管道</li>
+                
+                    <li>优化数据库查询性能提升 40%</li>
+                
+                    <li>设计 RESTful API 框架</li>
+                
+                </ul>
+                
+            </div>
+            
+            <div class="item">
+                <div class="item-title">后端开发工程师 | 阿里巴巴</div>
+                <div class="item-subtitle">2023-2024</div>
+                
+                <ul>
+                
+                    <li>参与微服务架构设计</li>
+                
+                    <li>实现分布式事务处理</li>
+                
+                    <li>代码审查和性能优化</li>
+                
+                </ul>
+                
+            </div>
+            
+        </div>
+        
+
+        <!-- 项目经历 -->
+        
+        <div class="section">
+            <div class="section-title">项目经历</div>
+            
+            <div class="item">
+                <div class="item-title">分布式爬虫系统</div>
+                <div class="item-subtitle">2023 | Python, Celery, Redis</div>
+                
+                <div class="item-desc">设计实现了高效的分布式爬虫系统，支持并发爬取</div>
+                
+                
+                <ul>
+                
+                    <li>支持每秒 1000+ 请求</li>
+                
+                    <li>自动去重和断点续传</li>
+                
+                    <li>完整的错误恢复机制</li>
+                
+                </ul>
+                
+            </div>
+            
+            <div class="item">
+                <div class="item-title">AI 内容审核平台</div>
+                <div class="item-subtitle">2024 | Python, FastAPI, Transformers</div>
+                
+                <div class="item-desc">基于深度学习的内容审核系统</div>
+                
+                
+                <ul>
+                
+                    <li>准确率达 95%</li>
+                
+                    <li>支持多种内容类型检测</li>
+                
+                    <li>毫秒级响应时间</li>
+                
+                </ul>
+                
+            </div>
+            
+        </div>
+        
+
+        <!-- 技能 -->
+        
+        <div class="section">
+            <div class="section-title">专业技能</div>
+            <div class="skills">
+            
+                <span class="skill-tag">Python</span>
+            
+                <span class="skill-tag">FastAPI</span>
+            
+                <span class="skill-tag">Django</span>
+            
+                <span class="skill-tag">Docker</span>
+            
+                <span class="skill-tag">Kubernetes</span>
+            
+                <span class="skill-tag">PostgreSQL</span>
+            
+                <span class="skill-tag">Redis</span>
+            
+                <span class="skill-tag">Celery</span>
+            
+                <span class="skill-tag">Git</span>
+            
+                <span class="skill-tag">AWS</span>
+            
+            </div>
+        </div>
+        
+
+        <!-- 其他信息 -->
+        
+        <div class="section">
+            <div class="section-title">其他信息</div>
+            
+            <div class="item">
+                <div class="item-title">语言能力</div>
+                <div class="item-desc">['中文 (母语)', '英文 (流利)']</div>
+            </div>
+            
+            
+            <div class="item">
+                <div class="item-title">证书资质</div>
+                <div class="item-desc">['CKA - Kubernetes认证']</div>
+            </div>
+            
+            
+        </div>
+        
+    </div>
+</body>
+</html>
